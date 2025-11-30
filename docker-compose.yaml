@@ -1,0 +1,23 @@
+services:
+  frontend-affiliate:
+    build: .
+    container_name: affiliate
+    ports:
+        - "3000:3000"
+    volumes:
+        - ./:/app
+        - /app/node_modules
+    environment:
+        - NODE_ENV=development
+        - NEXT_PUBLIC_NODE_ENV=local
+        - CHOKIDAR_USEPOLLING=true
+        - NEXT_WEBPACK_USEPOLLING=true
+    networks:
+        - affiliate
+    restart: always
+    command: npm run dev
+
+
+
+networks:
+  affiliate:
