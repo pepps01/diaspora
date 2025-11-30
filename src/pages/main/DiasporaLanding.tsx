@@ -10,6 +10,7 @@ import { Label } from '../../components/ui/label';
 import { Input } from '../../components/ui/input';
 // import Logo  from "./../../assets/UbaLogo.svg?react"
 import Logo from "./../../assets/Uba.png"
+import Note from "./../../assets/number.png";
 
 interface DiasporaLandingProps {
   onNavigate: (screen: 'virtual-card' | 'open-account' | 'send-money') => void;
@@ -108,8 +109,11 @@ export function DiasporaLanding() {
             </div>
 
             <div className="flex items-center gap-3">
-              <Button variant="ghost" size="icon">
+              <Button variant="ghost" size="icon" onClick={()=> navigate("/transaction-history")} className='relative cursor-pointer'>
                 <Bell className="size-5" />
+                      <div className="size-4  rounded-lg flex items-center justify-center absolute right-0 bottom-0">
+                        <img src={Note} alt="Logo" className="w-3 h-auto" />
+                      </div>
               </Button>
               <Avatar>
                 <AvatarFallback className="bg-[#c8102e] text-white">

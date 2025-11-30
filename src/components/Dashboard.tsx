@@ -17,7 +17,7 @@ const onSignOut =()=>{console.log("No worry")}
 
 export function Dashboard() {
     const navigate = useNavigate();
-
+  
   const cards = [
     { id: '1', name: 'Marketing Card', type: 'Virtual Debit', balance: 5420.50, last4: '4532', status: 'active' },
     { id: '2', name: 'Operations Card', type: 'Virtual Credit', balance: 12350.00, last4: '8765', status: 'active' },
@@ -53,13 +53,13 @@ export function Dashboard() {
               <Button variant="ghost" size="icon">
                 <Settings className="size-5" />
               </Button>
-              <Avatar>
+              {/* <Avatar>
                 <AvatarFallback>JD</AvatarFallback>
-              </Avatar>
-              <Button variant="ghost" onClick={onSignOut} className="hidden sm:flex">
+              </Avatar> */}
+              {/* <Button variant="ghost" onClick={onSignOut} className="hidden sm:flex">
                 <LogOut className="mr-2 size-4" />
                 Sign Out
-              </Button>
+              </Button> */}
             </div>
           </div>
         </div>
