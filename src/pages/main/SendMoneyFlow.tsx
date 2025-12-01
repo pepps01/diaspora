@@ -27,6 +27,8 @@ export function SendMoneyFlow() {
   const navigate = useNavigate();
   const [isEditing, setIsEditing] = useState(false);
 
+  const [isFocused, setIsFocused] = useState(false);
+
   const [currentStep, setCurrentStep] = useState<Step>('details');
   const [showPinDialog, setShowPinDialog] = useState(false);
   const [transactionPin, setTransactionPin] = useState('');
@@ -323,18 +325,19 @@ export function SendMoneyFlow() {
                 <div className="space-y-2">
                   <Label htmlFor="amount">Amount *</Label>
                   <div className="relative">
-                    <span className={`absolute left-2 top-1/2 -translate-y-1/2 text-slate-500 text-sm ${isEditing ? 'hidden' : ''}`}>
-                      {transferData.beneficiaryCurrency || '₦'}
-                    </span>
-
+                    {isFocused && !transferData.amount && (
+                        <span className={`absolute left-2 top-1/2 -translate-y-1/2 text-slate-500 text-sm ${isEditing ? 'hidden' : ''}`}>
+                          {transferData.beneficiaryCurrency || '₦'}
+                        </span>
+                      )}
                    
                     <Input
                       id="amount"
                       type="number"
                       placeholder={`${transferData.beneficiaryCurrency == "NGN"?"       0.00":"  0.00"}`}
                       value={transferData.amount}
-                      onFocus={() => setIsEditing(true)}
-                      onBlur={() => setIsEditing(false)}
+                      onFocus={() => setIsFocused(true)}
+                      onBlur={() => setIsFocused(false)}
                       onChange={handleAmountChange}
                       className={`${transferData.beneficiaryCurrency == "NGN"}?"pl-16":"pl-10"`}
                     />
@@ -435,7 +438,7 @@ export function SendMoneyFlow() {
                     </p>
                   </div>
                 </AlertDescription>
-              </Alert>
+              </Alert> 
 
               <div className="space-y-6">
                 <div className="space-y-2">
