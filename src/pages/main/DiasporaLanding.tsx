@@ -102,7 +102,7 @@ export function DiasporaLanding() {
                   <img src={Logo} alt="Logo" className="w-32 h-auto" />
                 </div>
                 <div>
-                  <h2 className="text-[#c8102e]">UBA Diaspora</h2>
+                  <h2 className="text-[#c8102e]">Self Service Portal</h2>
                   {/* <p className="text-slate-600 text-xs">Welcome back</p> */}
                 </div>
               </div>
@@ -140,9 +140,9 @@ export function DiasporaLanding() {
           <Alert className="mb-8 border-[#c8102e] bg-gradient-to-r from-[#c8102e]/10 to-orange-500/10 border-2 flex justify-center">
             <div className="flex flex-col items-center justify-center gap-4 py-3">
               <div className="flex items-center gap-3">
-                <div className="size-12 bg-[#c8102e] rounded-full flex items-center justify-center animate-pulse">
+                {/* <div className="size-12 bg-[#c8102e] rounded-full flex items-center justify-center animate-pulse">
                   <Building2 className="size-6 text-white" />
-                </div>
+                </div> */}
                 <AlertDescription className="text-lg text-center">
                   <span className="text-[#c8102e]">OPEN ACCOUNT TO ENJOY OVER 50% DISCOUNT ON ALL TRANSACTION RATES!</span>
                 </AlertDescription>

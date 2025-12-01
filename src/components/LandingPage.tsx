@@ -46,8 +46,8 @@ export function LandingPage() {
                 
               </div>
               <div>
-                <h1 className="text-[#c8102e]">UBA</h1>
-                <p className="text-slate-600 text-sm">United Bank for Africa</p>
+                <h3 className="text-[#c8102e]">Self service portal</h3>
+                {/* <p className="text-slate-600 text-sm">Self service portal</p> */}
               </div>
             </div>
           </div>
